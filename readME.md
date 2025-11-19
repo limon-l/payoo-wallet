@@ -1,118 +1,188 @@
-[Payoo-App](https://limon-l.github.io/payoo-wallet/)
+# **Payoo-Wallet — Modern Digital Payment & E-Wallet System**
 
-LogIn Credintials:
-Phone Number: 01000000000(11 digits required)
-Password: 3939
+[🌐 Live Demo](https://limon-l.github.io/payoo-wallet/)
+**Login Credentials (Demo Only):**
 
-Payoo-Wallet
+* **Phone Number:** `01000000000` (11 digits required)
+* **Password:** `3939`
 
-A modern, secure e-wallet client for the Payoo platform — enabling mobile payments, transfers, bill payments, and in-app purchases.
+---
 
-🚀 Features
+## ⚡ Overview
 
-Account management: create, authenticate, and manage user profiles
+**Payoo-Wallet** is a secure, feature-rich digital wallet and payment solution offering seamless mobile payments, peer-to-peer transfers, bill payments, and transaction history tracking. Designed with modular architecture and scalable backend support, Payoo-Wallet fits both personal projects and enterprise-level fintech systems.
 
-Multi-functional wallet: top-up, withdraw, and internal transfers
+---
 
-Bill payment & purchases: pay utilities, mobile recharges, and e-commerce within app
+## 🚀 Core Features
 
-Transaction history: detailed logs, filters, and status tracking
+### 🔐 **Account & Authentication**
 
-Secure payment flow: OTP, token-based authentication, encrypted storage
+* Secure login with phone number & password
+* Token-based session management
+* Encrypted user credential storage
 
-Modular architecture: backend-agnostic core, UI layer pluggable, supports REST/gRPC
+### 💰 **Wallet Operations**
 
-📦 Tech Stack
-Component Technologies
-Frontend/Mobile UI Flutter / React Native / Native iOS-Android
-Backend API Node.js / Java / Go REST or gRPC
-Database PostgreSQL or MySQL
-Authentication JWT + OAuth2, SMS OTP via Twilio or local provider
-Payment integration Payoo intermediate platform (licensed by State Bank)
-Payoo
-⚙ Installation & Setup
-Prerequisites
+* Fund Top-up
+* Withdraw to bank or agent
+* Internal P2P transfer
+* Real-time balance updates
 
-Node.js ≥ 16 or Go ≥ 1.19 (depending on backend)
+### 📄 **Bill Payment & Purchases**
 
-Database: PostgreSQL ≥ 12 or MySQL ≥ 8
+* Utility bills
+* Mobile recharge
+* Digital purchases
+* Integrated Payoo gateway
 
-(Optional) Mobile development tools: Android Studio, Xcode, Flutter SDK
+### 📊 **Transaction History**
 
-Getting Started
+* View all transactions with status
+* Filtering & category-based grouping
+* Downloadable/printable digital receipts
 
-Clone the repo:
+### 🛡 **Security**
 
+* OTP-based verification (future-ready)
+* JWT authentication
+* HTTPS-only communication
+* Rate-limiting & anti-abuse mechanisms
+
+---
+
+## 🧩 Tech Stack
+
+| Component              | Technologies                                     |
+| ---------------------- | ------------------------------------------------ |
+| **Frontend/Mobile UI** | Flutter, React Native, or Native iOS/Android     |
+| **Backend API**        | Node.js / Java / Go (REST or gRPC)               |
+| **Database**           | PostgreSQL / MySQL                               |
+| **Authentication**     | JWT + OAuth2, SMS OTP (Twilio or local provider) |
+| **Payment Gateway**    | Payoo Intermediate Platform                      |
+| **Deployment**         | Docker, Nginx, Cloud Hosting                     |
+
+---
+
+## ⚙️ Installation & Setup
+
+### **1️⃣ Prerequisites**
+
+* Node.js ≥ 16 **or** Go ≥ 1.19
+* PostgreSQL ≥ 12 / MySQL ≥ 8
+* Flutter SDK / Android Studio / Xcode *(optional for mobile)*
+* Git installed
+
+---
+
+### **2️⃣ Clone the Repository**
+
+```bash
 git clone https://github.com/limon-l/payoo-wallet.git
 cd payoo-wallet
+```
 
-Backend setup:
+---
 
+### **3️⃣ Backend Setup**
+
+```bash
 cd backend
 cp .env.example .env
+```
 
-# Configure DB credentials, JWT secrets, SMS provider, Payoo API keys
+Update:
 
-npm install # or go build / go mod tidy
-npm run migrate # run DB schema migrations
-npm start
+* Database credentials
+* JWT secrets
+* SMS provider keys
+* Payoo API keys
 
-Frontend setup (if applicable):
+Then run:
 
+```bash
+npm install        # Node.js
+npm run migrate    # Apply DB migrations
+npm start          # Start backend server
+```
+
+If using Go:
+
+```bash
+go mod tidy
+go run main.go
+```
+
+Backend will run at:
+👉 **[http://localhost:4000](http://localhost:4000)**
+
+---
+
+### **4️⃣ Frontend Setup**
+
+```bash
 cd ../frontend
-npm install # or flutter pub get
-npm run dev # or flutter run
+npm install        # React/JS
+npm run dev        # Start development server
+```
 
-Access the app:
+or for Flutter:
 
-Backend: http://localhost:4000
+```bash
+flutter pub get
+flutter run
+```
 
-Mobile: Scan simulator or target device via your development tools
+---
 
-🧪 Usage
+## 🧪 Usage (Demo Guide)
 
-Register or Log in with phone or credentials
+1. Log in using the provided test credentials
+2. Add funds or simulate balance top-up
+3. Transfer wallet-to-wallet
+4. Pay bills or recharge mobile
+5. View transaction history with detailed status & filtering
 
-Add funds via partner retail, agent, or bank integration
+---
 
-Pay bills or recharge mobile within the app
+## 🔒 Security Measures
 
-View history: see transactions, statuses, filters, and receipts
+* All sensitive user data encrypted
+* JWT access tokens with expiration
+* HTTPS-only backend communication
+* OTP-based login (optional module)
+* Anti-spam SMS rate limiting
+* Logical validation during money movement
+* No sensitive logs stored in server
 
-🛡 Security Considerations
+---
 
-Sensitive credentials and user data stored encrypted and never logged
+## 🔄 Contributing
 
-All API traffic secured via HTTPS
+Contributions are welcome!
+Follow these steps:
 
-OTP SMS limits and rate-limiting to deter abuse
+1. 🍴 **Fork** the repository
+2. 🧷 Create a new branch:
 
-Wallet state validated at every transaction step
+   ```bash
+   git checkout -b feature/my-new-feature
+   ```
+3. ✨ Commit your changes
+4. 📬 Submit a **Pull Request** with clear description and screenshots
 
-🔄 Contributing
+Please follow the project’s coding guidelines.
 
-We welcome contributions! Whether it’s bug fixes, new features, documentation, or testing:
+---
 
-🍴 Fork the repo
+## 📌 Roadmap / To-Dos
 
-🧷 Create a new branch: feature/awesome-update
+* [ ] Add CI/CD (GitHub Actions / CircleCI)
+* [ ] Full integration with Payoo Sandbox
+* [ ] Multi-language support (EN, VN)
+* [ ] Add push notifications
+* [ ] Create iOS & Android release builds
+* [ ] Add biometric authentication (Face ID / Fingerprint)
 
-🌟 Commit your changes
+---
 
-📬 Open a Pull Request with description and screenshots (if UI-related)
-
-Please follow the coding style guide and include tests where applicable.
-
-📄 License
-
-Distributed under the MIT License — see LICENSE for details.
-
-🙌 Notes & To-Dos
-
-Add CI/CD pipelines (GitHub Actions, CircleCI)
-
-Integrate live Payoo sandbox/testnet environments
-
-Expand multi-language localization (e.g. Vietnamese, English)
-
-Mobile app release builds (iOS App Store / Android Play Store)
